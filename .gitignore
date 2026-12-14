@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+
+# 凭据（绝不入库）
+.pypi_token
+
+# 备份/临时文件（绝不入库）
+*.bak*
+_bak_*
